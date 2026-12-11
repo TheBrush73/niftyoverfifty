@@ -25,5 +25,6 @@ jobs:
           git add data/buses.json
           if git diff --cached --quiet; then echo "No change"; exit 0; fi
           git commit -m "Update bus timetable"
+          git pull --rebase origin main
           git push
           gh workflow run deploy.yml
