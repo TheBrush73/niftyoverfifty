@@ -176,6 +176,9 @@ section.block { padding: 90px 0 30px; }
 .disclaimer { background: var(--yellow-soft); border-radius: 20px; padding: 20px 24px; margin-top: 50px; font-size: 18px; }
 .back-top { display: inline-block; margin-top: 16px; font-weight: 700; }
 
+/* Rows of cards inside one section */
+.entries + .entries { margin-top: 18px; }
+
 /* Transport: three stacked columns so short cards don't stretch */
 .entries.columns { grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); align-items: start; }
 .entries.columns .col { display: flex; flex-direction: column; gap: 18px; }
