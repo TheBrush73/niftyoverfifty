@@ -28,6 +28,7 @@ jobs:
           cp -r index.html directory.html assets _site/
           [ -f CNAME ] && cp CNAME _site/ || true
           mkdir -p _site/data
+          cp -r data/. _site/data/ 2>/dev/null || true
 
       - name: Fetch weather
         run: python3 scripts/fetch_weather.py _site/data/weather.json
