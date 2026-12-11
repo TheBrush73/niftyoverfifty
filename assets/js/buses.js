@@ -21,7 +21,7 @@
       box.innerHTML = "<ul>" + list.map(function (d) {
         var m = mins(now, d[0]);
         var day = d[0].slice(0, 10) === now.slice(0, 10) ? "" : " (" + new Date(d[0] + ":00").toLocaleDateString("en-IE", { weekday: "short" }) + ")";
-        var soon = m < 60 ? "in " + m + " min" : "";
+        var soon = m <= 1 ? "due now" : (m < 60 ? "in " + m + " min" : "");
         return "<li><strong>" + d[0].slice(11) + day + "</strong> <span class=\"route\">" + esc(d[1]) + "</span> " + esc(d[2]) +
           (soon ? " <em>· " + soon + "</em>" : "") + "</li>";
       }).join("") + "</ul>";
