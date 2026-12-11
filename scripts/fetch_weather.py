@@ -1,7 +1,7 @@
 """Fetch weather for the website and save it as data/weather.json.
 
 Runs on GitHub Actions every 30 minutes (see .github/workflows/deploy.yml).
-- Warnings: Met Éireann open data, county Dublin (EI07).
+- Warnings: Met Éireann open data (national feed), kept if they cover Dublin (EI07).
 - Forecast: Open-Meteo, for Rush (CC BY 4.0).
 If a source fails, the rest still gets written so the site never breaks.
 """
@@ -13,7 +13,8 @@ from datetime import datetime, timezone
 OUT = sys.argv[1] if len(sys.argv) > 1 else "data/weather.json"
 UA = {"User-Agent": "niftyoverfifty.ie weather widget"}
 
-WARNINGS_URL = "https://www.met.ie/Open_Data/json/warning_EI07.json"
+WARNINGS_URL = "https://www.met.ie/Open_Data/json/warning_IRELAND.json"
+DUBLIN = "EI07"  # Met Éireann region code for county Dublin
 FORECAST_URL = (
     "https://api.open-meteo.com/v1/forecast?latitude=53.522&longitude=-6.093"
     "&daily=weather_code,temperature_2m_max,temperature_2m_min,"
@@ -44,6 +45,14 @@ def warnings():
     out = []
     for w in data or []:
         if not isinstance(w, dict):
+            continue
+        print("  warning keys:", sorted(w.keys()), "regions:", w.get("regions"))
+        regions = w.get("regions") or []
+        if isinstance(regions, str):
+            regions = [regions]
+        text = (str(w.get("headline", "")) + " " + str(w.get("description", ""))).lower()
+        nationwide = "ireland" in text and "small craft" not in text and "gale" not in text
+        if DUBLIN not in regions and "dublin" not in text and not nationwide:
             continue
         out.append({
             "level": level_of(w),
