@@ -147,6 +147,8 @@ section.block { padding: 90px 0 30px; }
 .site-footer a { color: var(--yellow); }
 .site-footer .name { font-family: var(--display); font-weight: 800; font-size: 24px; }
 .site-footer .muted { opacity: .85; }
+.footer-bar { border-top: 1px solid rgba(255,251,242,.2); font-size: 16px; opacity: .8; }
+.site-footer .footer-bar .wrap { padding-top: 16px; padding-bottom: 18px; }
 
 /* ---------- Directory page ---------- */
 .page-hero { background: var(--navy); color: var(--sand); padding: 56px 0 70px; }
