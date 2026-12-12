@@ -7,7 +7,7 @@
 <meta name="description" content="Rush Senior Citizens – Nifty Over Fifty. Friendship, fun and day trips for the over-fifties of Rush, Co. Dublin. Mondays at 12 in Rush Community Centre.">
 <link rel="icon" href="assets/img/favicon.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/css/style.css?v=8">
+<link rel="stylesheet" href="assets/css/style.css?v=9">
 <meta property="og:title" content="Nifty Over Fifty – Rush Senior Citizens">
 <meta property="og:description" content="Friendship, fun and day trips for the over-fifties of Rush. Mondays at 12 in Rush Community Centre.">
 <meta property="og:image" content="https://niftyoverfifty.ie/assets/img/logo.png">
@@ -32,11 +32,13 @@
     </a>
     <a class="wx-pill" id="wx-pill" href="https://www.met.ie/weather-forecast/rush-dublin" hidden></a>
     </div>
-    <div class="menu">
-      <a href="#whats-on">What's On</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu"><span aria-hidden="true">☰</span> Menu</button>
+    <div class="menu" id="site-menu">
+      <a href="./" aria-current="page">Home</a>
+      <a href="whats-on.html">What's On</a>
       <a href="transport.html">Getting About</a>
       <a href="directory.html">Local Directory</a>
-      <a class="pill" href="#join">Join Us</a>
+      <a class="pill" href="join.html">Join Us</a>
     </div>
   </nav>
 </header>
@@ -50,7 +52,7 @@
       <h1>Nifty<br>Over <span>Fifty</span></h1>
       <p class="lead">Friendship, fun and day trips for the over-fifties of Rush. Come along, have a cuppa, and see what you've been missing.</p>
       <div class="buttons">
-        <a class="btn btn-yellow" href="#whats-on">See what's on</a>
+        <a class="btn btn-yellow" href="whats-on.html">See what's on</a>
         <a class="btn btn-light" href="directory.html">Local directory</a>
       </div>
     </div>
@@ -66,51 +68,15 @@
   </div>
 </section>
 
-<section class="block" id="whats-on">
+<section class="dir-section" id="explore">
   <div class="wrap">
-    <div class="section-head"><div><h2>What's on</h2><p>Our regular get-together, plus outings and parties through the year.</p></div></div>
-    <div class="cards">
-      <article class="card">
-        <div class="top bg-yellow"><div class="datebox"><span>EVERY</span><span>MON</span></div><span class="kind">Weekly</span></div>
-        <div class="body"><h3>Monday club</h3><p>A cuppa, a chat and good company at Rush Community Centre from 12 noon. €5 on the day.</p><span class="chip">Back in February</span></div>
-      </article>
-      <article class="card">
-        <div class="top bg-coral"><div class="datebox"><span>NEW</span><span>2027</span></div><span class="kind">Coming up</span></div>
-        <div class="body"><h3>Outings &amp; parties</h3><p>Day trips, breaks away and celebrations for members. Details are shared at the Monday club.</p><span class="chip">Members</span></div>
-      </article>
-      <article class="card">
-        <div class="top bg-sky"><div class="datebox"><span>ALL</span><span>50+</span></div><span class="kind">New faces</span></div>
-        <div class="body"><h3>First time?</h3><p>Just come along on a Monday. There's no need to book and no form to fill in. We'll put the kettle on.</p><span class="chip">All welcome</span></div>
-      </article>
-    </div>
-  </div>
-</section>
-
-
-<section class="dir-section" id="directory">
-  <div class="wrap">
-    <div class="section-head"><div><h2>Local directory</h2><p>Handy numbers and places around Rush, all in one spot. Tap a number on your phone to ring it.</p></div></div>
+    <div class="section-head"><div><h2>Find your way</h2><p>Pick a page. Tap a number on your phone to ring it.</p></div></div>
     <div class="emergency"><span class="big">Emergency: <a href="tel:112">112</a> or <a href="tel:999">999</a></span><span>Ambulance · Gardaí · Fire · Coast Guard</span></div>
     <div class="tiles">
-      <a class="tile" href="directory.html#helplines"><span class="ico" aria-hidden="true">💬</span><span class="t">Helplines</span><span class="s">Samaritans, ALONE, Pieta and more</span></a>
-      <a class="tile" href="directory.html#power-gas"><span class="ico" aria-hidden="true">⚡</span><span class="t">Power &amp; gas</span><span class="s">Power cuts, gas leaks, PowerCheck</span></a>
-      <a class="tile" href="directory.html#doctors"><span class="ico" aria-hidden="true">🩺</span><span class="t">Doctors &amp; GPs</span><span class="s">Rush practices and out-of-hours</span></a>
-      <a class="tile" href="directory.html#pharmacies"><span class="ico" aria-hidden="true">💊</span><span class="t">Pharmacies</span><span class="s">Three in Rush, with opening hours</span></a>
-      <a class="tile" href="transport.html"><span class="ico" aria-hidden="true">🚌</span><span class="t">Transport</span><span class="s">Next buses, community car, trains</span></a>
-      <a class="tile" href="directory.html#community"><span class="ico" aria-hidden="true">🏠</span><span class="t">Community services</span><span class="s">Library, council, Gardaí, parish</span></a>
-    </div>
-  </div>
-</section>
-
-<section class="block" id="join">
-  <div class="wrap">
-    <div class="join">
-      <div style="flex: 1 1 460px"><h2>Fancy joining us?</h2><p>Just turn up on a Monday at 12, or give us a ring and we'll tell you all about it.</p></div>
-      <div class="actions">
-        <a class="btn btn-navy" href="tel:+353892711406">Call 089 271 1406</a>
-        <a class="btn btn-whatsapp" href="https://wa.me/353892711406">💬 Message us on WhatsApp</a>
-        <a class="mail" href="mailto:rushseniorcitizens@gmail.com">rushseniorcitizens@gmail.com</a>
-      </div>
+      <a class="tile" href="whats-on.html"><span class="ico" aria-hidden="true">☕</span><span class="t">What's On</span><span class="s">The Monday club, outings and parties</span></a>
+      <a class="tile" href="transport.html"><span class="ico" aria-hidden="true">🚌</span><span class="t">Getting About</span><span class="s">Next buses, community car, trains</span></a>
+      <a class="tile" href="directory.html"><span class="ico" aria-hidden="true">📖</span><span class="t">Local Directory</span><span class="s">Helplines, doctors, pharmacies, power and gas, community services</span></a>
+      <a class="tile" href="join.html"><span class="ico" aria-hidden="true">👋</span><span class="t">Join Us</span><span class="s">How to come along and get in touch</span></a>
     </div>
   </div>
 </section>
@@ -125,5 +91,6 @@
 </footer>
 
 <script src="assets/js/weather.js?v=3" defer></script>
+<script src="assets/js/menu.js" defer></script>
 </body>
 </html>
