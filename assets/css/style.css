@@ -229,3 +229,4 @@ main:has(> .dir-section:last-child) + .site-footer { margin-top: 0; }
   body { background: #fff; font-size: 14pt; }
   .entry { break-inside: avoid; border-width: 1px; }
 }
+.home-emergency { padding-top: 10px; } .home-emergency .emergency { margin-bottom: 0; }
