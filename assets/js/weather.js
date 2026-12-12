@@ -72,8 +72,21 @@
     }
   }
 
+  function showPill(days, warnings) {
+    var el = document.getElementById("wx-pill");
+    if (!el || !days || !days.length) return;
+    var d = days[0], ic = ICONS[d.code] || ["🌡️", "Mixed"];
+    var txt = ic[0] + " Rush today " + Math.round(d.max) + "°";
+    if (d.gust >= 50) txt += " · Windy";
+    else if ((d.rain || 0) >= 50) txt += " · Rain likely";
+    if (warnings && warnings.length) { el.className += " " + warnings[0].level; txt = "⚠️ " + txt; }
+    el.innerHTML = esc(txt);
+    el.title = ic[1] + ", high " + Math.round(d.max) + "°, low " + Math.round(d.min) + "°. Tap for the full Met Éireann forecast.";
+    el.hidden = false;
+  }
+
   fetch("data/weather.json", { cache: "no-store" })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(function (data) { showBanner(data.warnings); showForecast(data.forecast, data.updated); })
+    .then(function (data) { showBanner(data.warnings); showPill(data.forecast, data.warnings); showForecast(data.forecast, data.updated); })
     .catch(function () { showForecast(null); });
 })();

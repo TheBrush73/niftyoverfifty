@@ -7,7 +7,7 @@
 <meta name="description" content="Rush Senior Citizens – Nifty Over Fifty. Friendship, fun and day trips for the over-fifties of Rush, Co. Dublin. Mondays at 12 in Rush Community Centre.">
 <link rel="icon" href="assets/img/favicon.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/css/style.css?v=7">
+<link rel="stylesheet" href="assets/css/style.css?v=8">
 <meta property="og:title" content="Nifty Over Fifty – Rush Senior Citizens">
 <meta property="og:description" content="Friendship, fun and day trips for the over-fifties of Rush. Mondays at 12 in Rush Community Centre.">
 <meta property="og:image" content="https://niftyoverfifty.ie/assets/img/logo.png">
@@ -25,13 +25,15 @@
 
 <header class="site-header">
   <nav class="wrap" aria-label="Main">
+    <div class="brand-row">
     <a class="brand" href="./">
       <img src="assets/img/logo-figures.png" alt="" width="131" height="48">
       <span class="brand-text"><span class="brand-name">Nifty Over Fifty</span><span class="brand-sub">Rush Senior Citizens</span></span>
     </a>
+    <a class="wx-pill" id="wx-pill" href="https://www.met.ie/weather-forecast/rush-dublin" hidden></a>
+    </div>
     <div class="menu">
       <a href="#whats-on">What's On</a>
-      <a href="#weather">Weather</a>
       <a href="transport.html">Getting About</a>
       <a href="directory.html">Local Directory</a>
       <a class="pill" href="#join">Join Us</a>
@@ -84,13 +86,6 @@
   </div>
 </section>
 
-<section class="block" id="weather">
-  <div class="wrap">
-    <div class="section-head"><div><h2>Weather in Rush</h2><p>The next few days at a glance, with any Met Éireann warnings for Dublin shown at the top of the page.</p></div></div>
-    <div id="forecast" class="weather-grid"><p>Loading the forecast…</p></div>
-    <p class="weather-note" id="weather-note">Warnings from <a href="https://www.met.ie/warnings">Met Éireann</a>. Forecast data by <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0).</p>
-  </div>
-</section>
 
 <section class="dir-section" id="directory">
   <div class="wrap">
@@ -129,6 +124,6 @@
   <div class="footer-bar"><div class="wrap">© 2026 Rush Senior Citizens – Nifty Over Fifty · Website by D. Mc Loughlin</div></div>
 </footer>
 
-<script src="assets/js/weather.js?v=2" defer></script>
+<script src="assets/js/weather.js?v=3" defer></script>
 </body>
 </html>

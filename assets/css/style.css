@@ -50,6 +50,12 @@ h2 { font-size: clamp(38px, 5vw, 56px); }
 .site-header { background: var(--navy); color: var(--sand); }
 .site-header nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; padding-top: 14px; padding-bottom: 14px; }
 .brand { display: flex; align-items: center; gap: 14px; color: var(--sand); text-decoration: none; }
+.brand-row { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 22px; }
+.wx-pill { background: rgba(255,251,242,.12); color: var(--sand); border: 2px solid rgba(255,251,242,.35); text-decoration: none; font-weight: 700; font-size: 17px; padding: 6px 14px; border-radius: 999px; white-space: nowrap; }
+.wx-pill:hover { background: var(--sand); color: var(--navy); }
+.wx-pill.yellow { background: var(--yellow); color: var(--navy); border-color: var(--yellow); }
+.wx-pill.orange { background: #F28C28; color: var(--navy); border-color: #F28C28; }
+.wx-pill.red { background: #D32F2F; color: #fff; border-color: #D32F2F; }
 .brand img { height: 48px; width: auto; }
 .brand-text { display: flex; flex-direction: column; line-height: 1.1; }
 .brand-name { font-family: var(--display); font-weight: 800; font-size: 24px; }
