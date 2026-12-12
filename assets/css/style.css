@@ -230,3 +230,5 @@ main:has(> .dir-section:last-child) + .site-footer { margin-top: 0; }
   .entry { break-inside: avoid; border-width: 1px; }
 }
 .home-emergency { padding-top: 10px; } .home-emergency .emergency { margin-bottom: 0; }
+.form-box { background: #fff; border: 3px solid var(--navy); border-radius: 20px; overflow: hidden; max-width: 760px; }
+.form-box iframe { display: block; width: 100%; height: 1000px; border: 0; }
