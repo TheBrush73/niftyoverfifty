@@ -240,3 +240,9 @@ section.block.tight { padding-top: 30px; }
 .gallery figure { margin: 0; background: #fff; border: 3px solid var(--navy); border-radius: 20px; overflow: hidden; }
 .gallery img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
 .gallery figcaption { padding: 10px 14px; font-size: 17px; font-weight: 700; }
+.taxis { list-style: none; margin: 6px 0 0; padding: 0; }
+.taxis li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; padding: 10px 0; border-top: 1px solid rgba(30,47,77,.2); }
+.taxis li:first-child { border-top: 0; }
+.taxis .who { font-size: 19px; }
+.taxis .wc { font-weight: 700; color: var(--sea); white-space: nowrap; }
+.taxis .call { white-space: nowrap; }
